@@ -6,10 +6,9 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Mohammad Mahdi
 middle_name:
 last_name: Khodabandeh
-contact_note: >
-  You can also reach me via mmk25[at]sfu[dot]ca
+institutional_email: mmk25@sfu.ca
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal academic webpage of Mohammad Mahdi Khodabandeh, PhD student at SFU.
+  Personal academic webpage of Mohammad Mahdi Khodabandeh, PhD candidate at SFU.
 # footer_text: >
 keywords: khodabandeh, mohammad-mahdi, mohammad-mahdi-khodabandeh, theoretical-computer-science, theory, complexity, algorithms # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)

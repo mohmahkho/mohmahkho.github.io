@@ -8,14 +8,17 @@
       institution: K. N. Toosi University of Technology
       year: 2022
 
-- title: Reserach Interests
+- title: Research Interests
   type: list
   contents:
     - Complexity Theory, Pseudorandomness, Combinatorics, Learning Theory, Interactive Proofs
 
-- title: Publications
+- title: Publications & Preprints
   type: time_table
   contents:
+    - year: Preprint 2026
+      items:
+        - Exponential Equidistribution of the Permanent in Odd Characteristic
     - year: FOCS 2026
       items:
         - On Sampling Lower Bounds for Polynomials
@@ -28,14 +31,14 @@
   contents:
     - year: 2026
       items:
-        - Subreviewed for STOC 26, FOCS 26, and RANDOM 26
+        - Subreviewed for STOC 2026, FOCS 2026, RANDOM 2026, and ITCS 2027
     - year: Summer 2025
       items:
         - Instructor of CMPT 210 Probability and Computing (SFU)
     - year: 2024
       items:
         - TA for CMPT 789 Applied Cryptography
-        - Volenteer for STOC 2024
+        - Volunteer for STOC 2024
         - TA for CMPT 478 Current Topics in Quantum Computing
         - TA for CMPT 404 Applied Cryptography
     - year: 2023

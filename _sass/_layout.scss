@@ -38,7 +38,55 @@ body.sticky-bottom-footer {
   }
 }
 
-// TODO: redefine content layout.
+.about-layout {
+  display: grid;
+  grid-template-areas: "content";
+  gap: 2rem;
+  align-items: start;
+
+  &.has-profile {
+    grid-template-areas: "profile" "content";
+  }
+
+  > .profile {
+    grid-area: profile;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  > .about-content {
+    grid-area: content;
+    min-width: 0;
+
+    > h2 {
+      margin-top: 1.75rem;
+    }
+  }
+
+  .about-intro > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-layout > .profile {
+    max-width: 240px;
+    justify-self: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .about-layout.has-profile {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+    grid-template-areas: "content profile";
+
+    &.profile-left {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+      grid-template-areas: "profile content";
+    }
+  }
+}
 
 /******************************************************************************
  * Publications
